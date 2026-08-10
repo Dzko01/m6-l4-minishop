@@ -1,0 +1,22 @@
+:root {
+    --primary: #0d6efd;
+    --background: #f8f9fa;
+}
+
+body {
+    background: var(--background);
+}
+
+footer {
+    position: sticky;
+    bottom: 0;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.navbar-brand img {
+    max-height: 32px;
+}

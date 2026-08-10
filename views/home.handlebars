@@ -1,0 +1,19 @@
+<div class="row mb-4">
+    <div class="col-12 text-center">
+        <h1>Bienvenido a {{mayusculas storeName}}</h1>
+        <p class="lead">{{welcomeMessage}}</p>
+    </div>
+</div>
+
+<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+    {{#if products}}
+        {{#each products}}
+            {{> common/card }}
+        {{/each}}
+    {{else}}
+        <div class="col-12 text-center">
+            <h2>No hay productos disponibles.</h2>
+            <a class="btn btn-primary" href="/crear-producto">Crear un producto</a>
+        </div>
+    {{/if}}
+</div>

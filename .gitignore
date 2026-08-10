@@ -1,0 +1,7 @@
+node_modules/
+.env
+
+# Notas de estudio personales (no forman parte de la entrega)
+ESTUDIO-*.md
+# Configuracion local del editor
+.claude/
